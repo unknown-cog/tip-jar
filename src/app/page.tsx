@@ -9,6 +9,10 @@ import {
   withdrawTips,
 } from '@/lib/eth'
 
+// ==============================
+// 과제 정보: 92212984 이시훈
+// ==============================
+
 export default function Home() {
   const [account, setAccount] = useState<string | undefined>(undefined)
   const [chainId, setChainId] = useState<number | undefined>(undefined)
@@ -113,7 +117,7 @@ export default function Home() {
           <button
             onClick={onConnect}
             disabled={loading}
-            className="rounded-lg px-4 py-2.5 bg-gradient-to-r from-black to-gray-800 text-white shadow hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-black disabled:opacity-50"
+            className="rounded-lg px-4 py-2.5 bg-linear-to-r from-black to-gray-800 text-white shadow hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-black disabled:opacity-50"
           >
             {account ? '지갑 새로고침' : '지갑 연결'}
           </button>
@@ -170,6 +174,11 @@ export default function Home() {
           {message}
         </div>
       )}
+
+      {/* ===== 학생 정보 표시 ===== */}
+      <footer className="mt-8 text-center text-sm text-gray-500">
+        학번: 92212984 | 이름: 이시훈
+      </footer>
     </div>
   )
 }
